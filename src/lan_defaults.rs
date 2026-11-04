@@ -16,5 +16,6 @@ pub(crate) fn apply() {
         ("enable-udp-punch".to_owned(), "Y".to_owned()),
         ("enable-ipv6-punch".to_owned(), "Y".to_owned()),
         ("enable-check-update".to_owned(), "N".to_owned()),
+        ("show-scam-warning".to_owned(), "N".to_owned()),
     ]);
 }
